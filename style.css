@@ -55,5 +55,5 @@ summary{cursor:pointer;font-weight:600;padding:.6rem 0}
 .callbar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:.6rem .8rem;z-index:5}
 .callbar a{display:block;text-align:center;background:var(--amber);color:#fff;font-weight:700;font-size:1.15rem;text-decoration:none;padding:.9rem;border-radius:.6rem}
 .callbar a:focus-visible{outline-color:var(--forest-d)}
-@media(min-width:720px){body{font-size:1.1rem}body:has(.callbar){padding-bottom:0}.callbar{display:none}.hdr-call{display:inline-block}.cards{grid-template-columns:repeat(3,1fr)}.wrap{max-width:52rem}.topbar p{max-width:52rem}}
+@media(min-width:720px){body{font-size:1.1rem}body:has(.callbar){padding-bottom:0}.callbar{display:none}.hdr-call{display:inline-block}.cards{grid-template-columns:repeat(3,1fr)}.cards.cards-2{grid-template-columns:repeat(2,1fr)}.wrap{max-width:52rem}.topbar p{max-width:52rem}}
 .nw{white-space:nowrap}
